@@ -1,0 +1,45 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "C# L01: first call",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build L01",
+      "program": "${workspaceFolder}/csharp/L01-first-call/bin/Debug/net10.0/FirstCall.dll",
+      "args": [],
+      "cwd": "${workspaceFolder}/csharp/L01-first-call",
+      "console": "integratedTerminal",
+      "stopAtEntry": false
+    },
+    {
+      "name": "C# L01: evals",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build L01",
+      "program": "${workspaceFolder}/csharp/L01-first-call/bin/Debug/net10.0/FirstCall.dll",
+      "args": ["eval"],
+      "cwd": "${workspaceFolder}/csharp/L01-first-call",
+      "console": "integratedTerminal",
+      "stopAtEntry": false
+    },
+    {
+      "name": "Python L01: first call",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/python/L01-first-call/first_call.py",
+      "python": "${workspaceFolder}/python/.venv/Scripts/python.exe",
+      "cwd": "${workspaceFolder}/python/L01-first-call",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Python L01: evals",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/python/L01-first-call/run_evals.py",
+      "python": "${workspaceFolder}/python/.venv/Scripts/python.exe",
+      "cwd": "${workspaceFolder}/python/L01-first-call",
+      "console": "integratedTerminal"
+    }
+  ]
+}

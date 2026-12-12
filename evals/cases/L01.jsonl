@@ -1,0 +1,3 @@
+{"id": "L01-capital", "turns": ["What is the capital of France? Answer in one word."], "max_tokens": 1024, "checks": [{"type": "stop_reason", "equals": "end_turn"}, {"type": "contains", "value": "Paris"}]}
+{"id": "L01-http-status", "turns": ["Which HTTP status code means Not Found? Reply with the number only."], "max_tokens": 1024, "checks": [{"type": "stop_reason", "equals": "end_turn"}, {"type": "contains", "value": "404"}]}
+{"id": "L01-cut-off", "turns": ["Explain step by step how HTTPS protects a request."], "max_tokens": 20, "checks": [{"type": "stop_reason", "equals": "max_tokens"}]}
