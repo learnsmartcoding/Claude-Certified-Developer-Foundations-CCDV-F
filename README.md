@@ -8,6 +8,4 @@ Lessons that build up from a first Claude API call to a tool-using agent with ev
 | `python/` | Python code, mirroring `csharp/` |
 | `evals/` | Test cases that both languages run |
 
-
-
 Set your API key in the `ANTHROPIC_API_KEY` environment variable. Never put it in a file in this repo.
